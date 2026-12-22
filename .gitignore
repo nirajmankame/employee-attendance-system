@@ -1,0 +1,10 @@
+out/
+lib/*.jar
+config/db.properties
+*.class
+*.pdf
+*.csv
+*.xls
+*.log
+.DS_Store
+Thumbs.db
