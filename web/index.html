@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Employee Attendance System — Dashboard Preview</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <h2>AttendanceHub</h2>
+      <nav>
+        <a href="#overview" class="active">Overview</a>
+        <a href="#attendance">Daily Logs</a>
+        <a href="#reports">Reports</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h1>Employee Attendance Dashboard</h1>
+          <p class="subtitle">Static HTML/CSS companion portal preview for the Java Swing + MySQL system</p>
+        </div>
+        <span class="role-badge">Role: ADMIN</span>
+      </header>
+
+      <section id="overview" class="stats-grid">
+        <div class="card">
+          <span class="label">Total Employees</span>
+          <strong class="value">120</strong>
+        </div>
+        <div class="card">
+          <span class="label">Present Today</span>
+          <strong class="value present">108</strong>
+        </div>
+        <div class="card">
+          <span class="label">Late Arrivals</span>
+          <strong class="value late">7</strong>
+        </div>
+        <div class="card">
+          <span class="label">Absent</span>
+          <strong class="value absent">5</strong>
+        </div>
+      </section>
+
+      <section id="attendance" class="panel">
+        <div class="panel-header">
+          <h2>Recent Attendance Logs</h2>
+          <div id="reports" class="actions">
+            <button type="button" class="btn secondary">Export Excel</button>
+            <button type="button" class="btn primary">Export PDF</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Code</th>
+                <th>Employee</th>
+                <th>Department</th>
+                <th>Clock In</th>
+                <th>Clock Out</th>
+                <th>Hours</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>EMP001</td>
+                <td>Aarav Sharma</td>
+                <td>Engineering</td>
+                <td>09:02</td>
+                <td>17:45</td>
+                <td>8.72</td>
+                <td><span class="pill present">PRESENT</span></td>
+              </tr>
+              <tr>
+                <td>EMP002</td>
+                <td>Priya Patel</td>
+                <td>Engineering</td>
+                <td>09:35</td>
+                <td>18:00</td>
+                <td>8.42</td>
+                <td><span class="pill late">LATE</span></td>
+              </tr>
+              <tr>
+                <td>EMP003</td>
+                <td>Rohan Verma</td>
+                <td>HR</td>
+                <td>09:00</td>
+                <td>13:15</td>
+                <td>4.25</td>
+                <td><span class="pill half">HALF_DAY</span></td>
+              </tr>
+              <tr>
+                <td>EMP004</td>
+                <td>Sneha Nair</td>
+                <td>Finance</td>
+                <td>08:55</td>
+                <td>17:30</td>
+                <td>8.58</td>
+                <td><span class="pill present">PRESENT</span></td>
+              </tr>
+              <tr>
+                <td>EMP005</td>
+                <td>Vikram Joshi</td>
+                <td>Operations</td>
+                <td>—</td>
+                <td>—</td>
+                <td>0.00</td>
+                <td><span class="pill absent">ABSENT</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
